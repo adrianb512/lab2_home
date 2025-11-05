@@ -26,10 +26,10 @@ def test_sub(a, b, expected):
 def test_div(a, b, expected):
     assert Calculator(a, b).div() == expected
 
-    @pytest.mark.parametrize("a,b,expected", [
+@pytest.mark.parametrize("a,b,expected", [
         (4, 2, 8),
         (8, 4, 32),
         (10, 2, 20),
     ])
-    def test_mul(a, b, expected):
-        assert Calculator(a, b).mul() == expected
+def test_mul(a, b, expected):
+    assert Calculator(a, b).mul() == expected
